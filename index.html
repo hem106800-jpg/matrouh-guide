@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#102b36">
+<title>دليل مرسى مطروح | موسوعة المدينة</title>
+<style>
+:root{
+ --ink:#102b36;--ink2:#183d49;--sea:#176b78;--aqua:#79c7c4;--sand:#e8d7b6;
+ --paper:#f4f2ec;--white:#fff;--muted:#697b7d;--line:rgba(16,43,54,.12);
+ --shadow:0 18px 45px rgba(16,43,54,.12);--radius:22px;
+}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:Tahoma,Arial,sans-serif;line-height:1.75}
+button,input{font:inherit}button,a{-webkit-tap-highlight-color:transparent}a{color:inherit;text-decoration:none}
+.topbar{position:sticky;top:0;z-index:50;background:rgba(16,43,54,.94);backdrop-filter:blur(14px);color:white;border-bottom:1px solid rgba(255,255,255,.12)}
+.nav{max-width:1200px;margin:auto;padding:12px 20px;display:flex;align-items:center;gap:16px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:800;white-space:nowrap}.brand-mark{width:42px;height:42px;border-radius:14px;display:grid;place-items:center;background:linear-gradient(145deg,#a8ddd5,#d9c49d);color:#102b36;font-size:22px;box-shadow:inset 3px 3px 8px #fff8,inset -4px -4px 8px #173c4455}
+.search-wrap{position:relative;flex:1}.search-wrap input{width:100%;border:1px solid #ffffff35;background:#ffffff12;color:white;border-radius:14px;padding:11px 42px 11px 14px;outline:none}.search-wrap input::placeholder{color:#d2dfdc}.search-icon{position:absolute;right:14px;top:9px;font-size:20px;color:#b6d8d3}
+.lang{border:1px solid #ffffff44;color:white;background:transparent;border-radius:12px;padding:9px 12px;cursor:pointer}
+main{max-width:1200px;margin:auto;padding:24px 20px 70px}
+.hero{position:relative;min-height:390px;border-radius:30px;overflow:hidden;color:white;display:flex;align-items:end;padding:clamp(24px,5vw,55px);background:linear-gradient(0deg,rgba(5,24,31,.86),rgba(5,24,31,.08)),url('https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1800&q=85') center/cover;box-shadow:var(--shadow);isolation:isolate}
+.hero:after{content:"";position:absolute;inset:18px;border:1px solid #ffffff55;border-radius:22px;pointer-events:none}
+.hero-content{position:relative;z-index:1;max-width:650px}.eyebrow{letter-spacing:2px;color:#b9e6dc;font-size:12px;font-weight:bold}.hero h1{font-size:clamp(32px,5vw,58px);line-height:1.2;margin:10px 0}.hero p{font-size:16px;color:#edf6f2;max-width:570px;margin:0 0 20px}
+.hero-actions{display:flex;gap:10px;flex-wrap:wrap}.btn{border:0;border-radius:13px;padding:11px 17px;cursor:pointer;font-weight:700;display:inline-flex;align-items:center;justify-content:center;gap:7px;transition:.2s}.btn-primary{background:var(--sand);color:var(--ink)}.btn-glass{background:#ffffff20;color:white;border:1px solid #ffffff60}.btn:hover{transform:translateY(-2px)}
+.section-head{display:flex;align-items:end;justify-content:space-between;gap:12px;margin:34px 2px 16px}.section-head h2{margin:0;font-size:24px}.section-head p{margin:3px 0 0;color:var(--muted);font-size:13px}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.card{position:relative;min-height:190px;border-radius:var(--radius);background:linear-gradient(145deg,#fff,#e9eee9);border:1px solid #fff;box-shadow:0 9px 24px rgba(16,43,54,.08);overflow:hidden;cursor:pointer;transform-style:preserve-3d;transition:transform .25s,box-shadow .25s}
+.card:hover{transform:perspective(900px) rotateX(2deg) rotateY(-2deg) translateY(-5px);box-shadow:0 22px 38px rgba(16,43,54,.16)}
+.card-media{height:132px;background:#c6ded8 center/cover;position:relative}.card-media:after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,#102b3666,transparent 75%)}
+.card-body{padding:15px}.card h3{margin:0 0 5px;font-size:17px}.card p{margin:0;color:var(--muted);font-size:13px;line-height:1.6}.card-tag{position:absolute;top:12px;right:12px;z-index:1;background:#102b36cc;color:white;border-radius:20px;padding:4px 9px;font-size:11px}
+.card-arrow{position:absolute;left:15px;bottom:17px;color:var(--sea);font-size:20px}
+.icon-card{min-height:170px;padding:22px;background:linear-gradient(145deg,#fff,#e5efea)}.icon-card .emoji{font-size:32px;display:block;margin-bottom:10px;filter:drop-shadow(2px 4px 3px #173c4430)}
+.pagebar{display:flex;align-items:center;gap:12px;margin:4px 0 22px}.back{background:white;border:1px solid var(--line);border-radius:12px;padding:9px 14px;cursor:pointer;color:var(--ink);font-weight:bold}.crumb{color:var(--muted);font-size:13px}
+.page-title{margin:0;font-size:29px}.page-intro{color:var(--muted);margin:4px 0 0}
+.detail{display:grid;grid-template-columns:1.05fr .95fr;gap:22px;background:white;border:1px solid var(--line);border-radius:26px;padding:18px;box-shadow:var(--shadow)}
+.detail-main-img{width:100%;height:340px;object-fit:cover;border-radius:18px;background:#d5e5df}.thumbs{display:flex;gap:9px;overflow:auto;margin-top:10px}.thumbs img{width:88px;height:68px;object-fit:cover;border-radius:10px;cursor:pointer;border:2px solid transparent}.thumbs img.active{border-color:var(--sea)}
+.detail h2{font-size:27px;margin:5px 0}.detail-copy{color:#53696b}.detail-actions{display:flex;flex-wrap:wrap;gap:9px;margin:18px 0}.action{padding:10px 13px;border-radius:12px;background:#e9f3ef;color:#164c52;font-weight:bold;font-size:13px}.action.disabled{opacity:.45;pointer-events:none}.info-box{background:#f5f7f3;border-radius:15px;padding:13px;margin-top:12px;font-size:13px}.info-box strong{display:block;margin-bottom:3px}
+.notice{padding:13px 16px;border-radius:14px;background:#fff4d9;color:#70531a;border:1px solid #ead7a6;margin:18px 0;font-size:13px}
+.sources{margin-top:22px;padding:18px;background:#edf2ed;border-radius:18px}.sources h3{margin:0 0 8px}.sources ul{margin:0;padding-right:20px;color:#53696b;font-size:13px}
+.empty{padding:40px;text-align:center;color:var(--muted);background:white;border-radius:18px}
+footer{background:var(--ink);color:#d8e8e2;padding:26px 20px;text-align:center;font-size:12px}footer strong{color:white}
+.hidden{display:none!important}.results-label{color:var(--muted);font-size:13px;margin:14px 0}
+@media(max-width:800px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.detail{grid-template-columns:1fr}.detail-main-img{height:270px}.nav{gap:9px}.brand span:last-child{display:none}}
+@media(max-width:520px){main{padding:14px 13px 50px}.nav{padding:10px 12px}.brand-mark{width:36px;height:36px}.lang{padding:8px}.hero{min-height:360px;border-radius:22px;padding:25px 20px}.hero:after{inset:10px}.grid{gap:11px}.card{border-radius:17px;min-height:170px}.card-media{height:108px}.card-body{padding:12px}.card h3{font-size:15px}.card p{font-size:12px}.icon-card{padding:16px}.section-head h2{font-size:20px}.page-title{font-size:24px}}
+</style>
+</head>
+<body>
+<header class="topbar"><div class="nav">
+ <a class="brand" href="#" onclick="goHome();return false"><span class="brand-mark">م</span><span>دليل مرسى مطروح</span></a>
+ <div class="search-wrap"><span class="search-icon">⌕</span><input id="search" type="search" placeholder="ابحث عن شاطئ، فندق، مطعم، معلم..." autocomplete="off"></div>
+ <button class="lang" type="button" onclick="alert('واجهة الموقع الحالية باللغة العربية. يمكن إضافة ترجمة متعددة اللغات لاحقاً.')">AR</button>
+</div></header>
+<main>
+<section id="homeView">
+ <div class="hero"><div class="hero-content"><div class="eyebrow">M A R S A  M A T R U H</div><h1>مطروح… حكاية بحر وتاريخ</h1><p>دليلك لاستكشاف الشواطئ والمعالم التاريخية والإقامة والمطاعم والخدمات في مدينة مرسى مطروح.</p><div class="hero-actions"><button class="btn btn-primary" onclick="openCategory('history')">اكتشف تاريخ مطروح</button><button class="btn btn-glass" onclick="openCategory('beaches')">استكشف الشواطئ</button></div></div></div>
+ <div class="section-head"><div><h2>استكشف الدليل</h2><p>اختر قسماً للانتقال إلى محتواه وتفاصيله.</p></div></div>
+ <div class="grid" id="mainCategories"></div>
+ <div class="notice">تنبيه: هذا الدليل قالب قابل للتحديث. لا تُعرض أرقام أو مواعيد أو بيانات منشآت غير مؤكدة. أضف بيانات التواصل والصور الحقيقية بعد التحقق منها.</div>
+</section>
+<section id="listingView" class="hidden">
+ <div class="pagebar"><button class="back" onclick="goBack()">→ رجوع</button><span class="crumb" id="crumb"></span></div>
+ <h1 class="page-title" id="listingTitle"></h1><p class="page-intro" id="listingIntro"></p>
+ <div class="results-label" id="listingCount"></div><div class="grid" id="listingGrid"></div>
+ <div id="listingSources"></div>
+</section>
+<section id="detailView" class="hidden">
+ <div class="pagebar"><button class="back" onclick="goBack()">→ رجوع</button><span class="crumb" id="detailCrumb"></span></div>
+ <div id="detailContent"></div>
+</section>
+<section id="searchView" class="hidden">
+ <div class="pagebar"><button class="back" onclick="goHome()">→ الرئيسية</button><span class="crumb">نتائج البحث</span></div>
+ <h1 class="page-title">نتائج البحث</h1><p class="page-intro" id="searchIntro"></p><div class="grid" id="searchGrid"></div>
+</section>
+</main>
+<footer><strong>دليل مرسى مطروح</strong><br>محتوى تعريفي قابل للتحديث. تحقق من المعلومات قبل الاعتماد عليها، خصوصاً بيانات الاتصال والخدمات.</footer>
+<script>
+// ============================================================
+// قاعدة البيانات: أضف وعدّل الأماكن من هنا فقط.
+// الصور: ضع روابط مباشرة تنتهي غالباً بـ jpg أو png أو webp داخل images.
+// الهاتف: أضف الرقم بصيغة دولية من دون + داخل phone وواتساب داخل whatsapp.
+// الخرائط: ضع رابط Google Maps في map. لا تضع بيانات غير مؤكدة.
+// ============================================================
+const DB = {
+ categories:[
+  {id:"history",title:"التاريخ والمعالم الأثرية",desc:"رحلة عبر تاريخ الساحل الغربي ومطروح.",icon:"🏛️",image:"https://images.unsplash.com/photo-1568322445389-f64ac2515020?auto=format&fit=crop&w=900&q=80",subs:[
+   {id:"ancient",title:"العصور القديمة والفرعونية",desc:"آثار وحصون وشواهد من تاريخ المنطقة.",items:[
+    {id:"umm-rakham",name:"قلعة أم الرخم",desc:"موقع أثري من عصر الدولة الحديثة يرتبط بمنشآت التحصين المصرية غرب مرسى مطروح. ينبغي الرجوع إلى تقارير الحفائر لتحديد تفاصيل الموقع وتاريخه بدقة.",images:[],map:"https://www.google.com/maps/search/?api=1&query=Umm+el+Rakhham+Matrouh",tips:"تحقق من إمكانية الزيارة وحالة الموقع قبل التوجه."}
+   ]},
+   {id:"greek-roman",title:"العصر اليوناني والروماني",desc:"بارايتونيوم والرحلات القديمة على الساحل.",items:[
+    {id:"paraetonium",name:"بارايتونيوم",desc:"الاسم القديم المرتبط بمرسى مطروح في المصادر الجغرافية الكلاسيكية. تُراجع النصوص القديمة عند تناول حدود المدينة وموقعها التاريخي.",images:[],map:"https://www.google.com/maps/search/?api=1&query=Marsa+Matruh"},
+    {id:"alexander",name:"طريق الإسكندر الأكبر",desc:"تذكر المصادر القديمة مرور الإسكندر في الساحل المصري الغربي خلال رحلته إلى واحة سيوة سنة 331 ق.م. يجب التفريق بين الروايات القديمة والتفاصيل التي تحتاج إلى إثبات أثري.",images:[],map:"https://www.google.com/maps/search/?api=1&query=Marsa+Matruh"},
+    {id:"cleopatra-bath",name:"حمام كليوباترا",desc:"موقع ساحلي معروف قرب مرسى مطروح، وتتناقل الروايات الشعبية ارتباطه بكليوباترا. لا ينبغي اعتبار هذا الارتباط حقيقة تاريخية محسومة دون دليل.",images:[],map:"https://www.google.com/maps/search/?api=1&query=Cleopatra+Bath+Marsa+Matruh"}
+   ]},
+   {id:"islamic",title:"العصر الإسلامي وهجرات القبائل",desc:"تحولات الساحل الغربي وحركة القبائل العربية.",items:[
+    {id:"tribal-history",name:"القبائل العربية في مطروح",desc:"تتناول المصادر التاريخية هجرات بني سليم وبني هلال وانتشار بطون عربية في برقة والصحراء الغربية. تختلف تفاصيل الاستقرار والأنساب بحسب المصدر والرواية المحلية.",images:[],map:"https://www.google.com/maps/search/?api=1&query=Matrouh+Egypt"}
+   ]},
+   {id:"world-wars",title:"الحربان العالميتان",desc:"محطات من تاريخ مطروح العسكري الحديث.",items:[
+    {id:"wadi-majed",name:"وادي ماجد",desc:"يرتبط اسم وادي ماجد بأحداث عسكرية وقعت في ديسمبر 1915 في سياق الصراع على الحدود الغربية وحركة السنوسية. يلزم توثيق تفاصيل المعركة من سجلات الأرشيف قبل نشر رواية تفصيلية.",images:[],map:"https://www.google.com/maps/search/?api=1&query=Wadi+Majid+Matrouh"},
+    {id:"rommel-cave",name:"كهف روميل",desc:"موقع كهفي في مرسى مطروح ارتبط اسمه بالقائد الألماني إرفين روميل خلال الحرب العالمية الثانية، ويُعرض اليوم بوصفه معلماً تاريخياً محلياً.",images:[],map:"https://www.google.com/maps/search/?api=1&query=Rommel+Cave+Marsa+Matruh"},
+    {id:"el-alamein",name:"متحف ومعارك العلمين",desc:"شهدت منطقة العلمين أحداثاً محورية في حملة شمال أفريقيا خلال الحرب العالمية الثانية، ويعرض المتحف جوانب من تاريخ تلك المعارك.",images:[],map:"https://www.google.com/maps/search/?api=1&query=El+Alamein+Military+Museum"}
+   ]},
+   {id:"museums",title:"المتاحف",desc:"مجموعات ومقتنيات تحفظ ذاكرة المنطقة.",items:[
+    {id:"matrouh-museum",name:"متحف آثار مطروح",desc:"متحف مخصص لعرض جوانب من تاريخ وآثار محافظة مطروح. تحقق من مواعيد الزيارة والافتتاح من الجهة الرسمية قبل الذهاب.",images:[],map:"https://www.google.com/maps/search/?api=1&query=Matrouh+Museum"},
+    {id:"alamein-museum",name:"متحف العلمين العسكري",desc:"يعرض تاريخ معارك العلمين والحرب العالمية الثانية من خلال قاعات ومقتنيات عسكرية.",images:[],map:"https://www.google.com/maps/search/?api=1&query=El+Alamein+Military+Museum"}
+   ]}
+  ]},
+  {id:"beaches",title:"السياحة والشواطئ",desc:"خلجان وشواطئ ومزارات ورحلات بحرية.",icon:"🌊",image:"https://images.unsplash.com/photo-1500375592092-40eb2168fd21?auto=format&fit=crop&w=900&q=80",subs:[
+   {id:"beach-list",title:"الشواطئ",desc:"اختر الشاطئ لعرض الوصف والموقع والنصائح.",items:[
+    ...["عجيبة","الغرام","روميل","الأبيض","كليوباترا","الليدو","البوسيت"].map((n,i)=>({id:"beach-"+i,name:"شاطئ "+n,desc:"أحد الشواطئ المعروفة في مرسى مطروح. تختلف طبيعة البحر ودرجة الأمان والازدحام حسب الطقس والموسم؛ اتبع تعليمات المنقذين والجهات المحلية.",images:[],map:"https://www.google.com/maps/search/?api=1&query="+encodeURIComponent(n+" Beach Marsa Matruh"),tips:"تحقق من حالة البحر والأعلام التحذيرية، ولا تسبح في المناطق غير المخصصة."}))
+   ]},
+   {id:"sights",title:"المزارات السياحية",desc:"أماكن تستحق الاستكشاف.",items:[
+    {id:"salt-cave",name:"مناطق الكهوف والتكوينات الساحلية",desc:"توجد على امتداد الساحل تكوينات طبيعية ومواقع ساحلية؛ أضف هنا المواقع المحددة بعد التحقق من أسمائها وإتاحتها للزيارة.",images:[],map:"https://www.google.com/maps/search/?api=1&query=Marsa+Matruh+tourist+attractions"}
+   ]},
+   {id:"sea-trips",title:"الرحلات البحرية",desc:"رحلات القوارب والجولات الساحلية.",items:[
+    {id:"boat-trips",name:"رحلات بحرية في خليج مطروح",desc:"تتوفر أنشطة بحرية موسمية عبر مشغلين محليين. تأكد من الترخيص، ومعدات السلامة، وحالة الطقس، والسعر قبل الحجز.",images:[],map:"https://www.google.com/maps/search/?api=1&query=Marsa+Matruh+boat+trips",tips:"لا تحجز قبل التأكد من ترخيص المشغل ووسائل السلامة."}
+   ]}
+  ]},
+  {id:"stay",title:"الفنادق والشاليهات والشقق",desc:"خيارات الإقامة والمصايف في مرسى مطروح.",icon:"🏨",image:"https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=900&q=80",subs:[
+   {id:"buildings",title:"العماير والأبراج المصيفية",desc:"بيانات الأبراج والعمارات المصيفية.",items:[
+    {id:"qasr-alshorouq",name:"برج قصر الشروق",desc:"خيار إقامة أُدرج بناءً على طلب صاحب الموقع. أضف العنوان الدقيق، صور الوحدات، مواصفات الشقق، الأسعار الموسمية وبيانات التواصل بعد التحقق.",images:[],phone:"",whatsapp:"",map:"",features:["صور الوحدات","عدد الغرف","المسافة من البحر","الخدمات المتاحة"],tips:"لا تعتمد أي سعر أو توافر قبل التواصل المباشر مع الإدارة."},
+    {id:"building-example",name:"أضف اسم العمارة هنا",desc:"استبدل هذا العنصر ببيانات عمارة موثقة.",images:[],phone:"",whatsapp:"",map:""}
+   ]},
+   {id:"hotels",title:"الفنادق",desc:"الفنادق وبيانات الحجز.",items:[
+    {id:"hotel-example",name:"أضف اسم الفندق",desc:"أضف وصفاً موثقاً ومعلومات الخدمات والحجز.",images:[],phone:"",whatsapp:"",map:""}
+   ]},
+   {id:"villages",title:"الشاليهات والقرى السياحية",desc:"القرى والوحدات المصيفية.",items:[
+    {id:"village-example",name:"أضف اسم القرية السياحية",desc:"أضف الموقع والمرافق وطرق الحجز بعد التحقق.",images:[],phone:"",whatsapp:"",map:""}
+   ]},
+   {id:"apartments",title:"الشقق المفروشة",desc:"شقق للإيجار اليومي والموسمي.",items:[
+    {id:"apartment-example",name:"أضف بيانات الشقة",desc:"أضف عدد الغرف والطاقة الاستيعابية والموقع والسعر بعد التحقق.",images:[],phone:"",whatsapp:"",map:""}
+   ]}
+  ]},
+  {id:"food",title:"المطاعم والكافيهات",desc:"مطاعم الأسماك والمشويات والأكلات المحلية.",icon:"🍽️",image:"https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=900&q=80",subs:[
+   {id:"restaurants",title:"المطاعم",desc:"اختر نوع المطعم.",items:[
+    {id:"seafood",name:"مطاعم الأسماك",desc:"أضف أسماء المطاعم وعناوينها وقوائمها بعد التحقق.",images:[],phone:"",whatsapp:"",map:""},
+    {id:"grills",name:"مطاعم المشويات",desc:"أضف بيانات المطاعم وأرقام الطلبات الموثقة.",images:[],phone:"",whatsapp:"",map:""},
+    {id:"fastfood",name:"الوجبات السريعة",desc:"أضف بيانات الفروع ومواعيد العمل بعد التحقق.",images:[],phone:"",whatsapp:"",map:""},
+    {id:"bedouin-food",name:"الأكل البدوي",desc:"أضف المطاعم التي تقدم الأكلات البدوية التقليدية.",images:[],phone:"",whatsapp:"",map:""}
+   ]},
+   {id:"cafes",title:"الكافيهات",desc:"جلسات على البحر ووسط المدينة.",items:[
+    {id:"sea-cafes",name:"كافيهات على البحر",desc:"أضف أسماء الأماكن ومواقع الجلوس والتواصل.",images:[],phone:"",whatsapp:"",map:""},
+    {id:"downtown-cafes",name:"كافيهات وسط البلد",desc:"أضف بيانات الكافيهات ومواعيدها بعد التحقق.",images:[],phone:"",whatsapp:"",map:""}
+   ]}
+  ]},
+  {id:"medical",title:"الصيدليات والطوارئ الطبية",desc:"جهات الرعاية الصحية وأرقام الطوارئ.",icon:"✚",image:"https://images.unsplash.com/photo-1586773860418-d37222d8fce3?auto=format&fit=crop&w=900&q=80",subs:[
+   {id:"pharmacies",title:"الصيدليات",desc:"أضف الصيدليات ومواعيدها بعد التأكد هاتفياً.",items:[
+    {id:"pharmacy-example",name:"أضف اسم الصيدلية",desc:"العنوان ومواعيد العمل، بما فيها خدمة 24 ساعة، يجب تأكيدها من الصيدلية مباشرة.",images:[],phone:"",whatsapp:"",map:"",hours:"غير موثقة بعد"}
+   ]},
+   {id:"clinics",title:"المستشفيات والمراكز الطبية",desc:"بيانات المنشآت الطبية.",items:[
+    {id:"hospital-example",name:"أضف اسم المستشفى أو المركز",desc:"أضف التخصصات والعنوان ورقم الاستقبال بعد التحقق.",images:[],phone:"",whatsapp:"",map:""}
+   ]},
+   {id:"emergency",title:"أرقام الطوارئ",desc:"أرقام عامة داخل مصر.",items:[
+    {id:"ambulance",name:"الإسعاف",desc:"رقم الإسعاف في مصر.",phone:"123",images:[]},
+    {id:"police",name:"شرطة النجدة",desc:"رقم شرطة النجدة في مصر.",phone:"122",images:[]},
+    {id:"civil-defense",name:"الحماية المدنية",desc:"رقم الحماية المدنية/المطافئ في مصر.",phone:"180",images:[]},
+    {id:"matrouh-rescue",name:"نجدة مطروح",desc:"أضف الرقم المحلي بعد التحقق من مصدر رسمي.",phone:"",images:[]}
+   ]}
+  ]},
+  {id:"shopping",title:"التسوق ومحلات الملابس",desc:"الأسواق والمولات والمنتجات المحلية.",icon:"🛍️",image:"https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&w=900&q=80",subs:[
+   {id:"clothes",title:"محلات الملابس",desc:"رجالي وحريمي وأطفال.",items:[
+    {id:"menswear",name:"ملابس رجالي",desc:"أضف أسماء المحلات والعناوين والصور.",images:[],phone:"",whatsapp:"",map:""},
+    {id:"womenswear",name:"ملابس حريمي",desc:"أضف بيانات المحلات الموثقة.",images:[],phone:"",whatsapp:"",map:""},
+    {id:"kidswear",name:"ملابس أطفال",desc:"أضف بيانات المحلات الموثقة.",images:[],phone:"",whatsapp:"",map:""}
+   ]},
+   {id:"markets",title:"الأسواق والمولات",desc:"أماكن التسوق في المدينة.",items:[
+    {id:"libyan-market",name:"السوق الليبي",desc:"أضف الموقع الدقيق وساعات العمل بعد التحقق.",images:[],phone:"",whatsapp:"",map:""},
+    {id:"malls",name:"المولات ومراكز التسوق",desc:"أضف أسماء المراكز ومواقعها.",images:[],phone:"",whatsapp:"",map:""}
+   ]},
+   {id:"local-products",title:"الهدايا والمنتجات البدوية",desc:"منتجات محلية من مطروح وسيوة.",items:[
+    {id:"olive",name:"الزيتون وزيت الزيتون",desc:"منتجات محلية؛ أضف المتاجر ومصدر المنتج.",images:[],phone:"",whatsapp:"",map:""},
+    {id:"fig",name:"التين المجفف",desc:"منتج تشتهر به مناطق من الساحل؛ أضف نقاط البيع الموثقة.",images:[],phone:"",whatsapp:"",map:""},
+    {id:"dates",name:"البلح السيوي",desc:"أضف المتاجر والمنتجات ومعلومات المنشأ.",images:[],phone:"",whatsapp:"",map:""}
+   ]}
+  ]},
+  {id:"services",title:"الخدمات العامة والمواصلات",desc:"التنقل والاحتياجات اليومية وخدمات السيارات.",icon:"🚕",image:"https://images.unsplash.com/photo-1519501025264-65ba15a82390?auto=format&fit=crop&w=900&q=80",subs:[
+   {id:"transport",title:"المواصلات والمواقف",desc:"المحطات ووسائل الانتقال.",items:[
+    {id:"train",name:"محطة القطار",desc:"أضف بيانات المحطة ومواعيد الرحلات من الجهة المشغلة.",images:[],phone:"",whatsapp:"",map:"https://www.google.com/maps/search/?api=1&query=Marsa+Matruh+Train+Station"},
+    {id:"parking",name:"مواقف السيارات",desc:"أضف مواقع المواقف وخطوط السير.",images:[],phone:"",whatsapp:"",map:""}
+   ]},
+   {id:"taxi",title:"التاكسي والليموزين",desc:"شركات وخدمات الانتقال.",items:[
+    {id:"limousine",name:"شركات الليموزين",desc:"أضف الشركات المرخصة وأرقام الحجز.",images:[],phone:"",whatsapp:"",map:""},
+    {id:"taxi-service",name:"التاكسي",desc:"أضف نقاط الخدمة وأرقام التواصل الموثقة.",images:[],phone:"",whatsapp:"",map:""}
+   ]},
+   {id:"daily",title:"الخدمات اليومية",desc:"احتياجات السكان والزوار.",items:[
+    {id:"supermarkets",name:"السوبر ماركت",desc:"أضف المتاجر وساعات العمل.",images:[],phone:"",whatsapp:"",map:""},
+    {id:"workshops",name:"ورش السيارات",desc:"أضف الورش والتخصصات وأرقام التواصل.",images:[],phone:"",whatsapp:"",map:""},
+    {id:"fuel",name:"محطات الوقود",desc:"أضف المحطات ومواقعها والخدمات المتاحة.",images:[],phone:"",whatsapp:"",map:""}
+   ]}
+  ]}
+ ],
+ sources:[
+  "هيرودوت، التاريخ، مع مراعاة اختلاف ترقيم الفقرات بين الطبعات والترجمات.",
+  "سترابو، الجغرافيا، الكتاب السابع عشر، مع مراجعة النص والترجمة المعتمدة.",
+  "أريانوس، حملة الإسكندر، الكتاب الثالث، عند تناول رحلة الإسكندر إلى واحة آمون.",
+  "ابن خلدون، كتاب العبر، لأخبار القبائل والهجرات مع مقارنة الروايات.",
+  "أحمد فخري، دراسات وكتب واحة سيوة والصحراء الغربية.",
+  "تقارير الحفائر الأثرية المنشورة عن مواقع الساحل الغربي وقلعة أم الرخم.",
+  "Imperial War Museums وThe National Archives (UK) للصور والوثائق العسكرية.",
+  "متحف العلمين العسكري ووزارة السياحة والآثار للمعلومات الخاصة بالمتاحف والمواقع."
+ ]
+};
+
+// بيانات الحالة والتنقل
+let stack=[];
+let currentCategory=null,currentSub=null;
+const $=id=>document.getElementById(id);
+function allItems(){let a=[];DB.categories.forEach(c=>c.subs.forEach(s=>s.items.forEach(i=>a.push({...i,category:c.title,sub:s.title,catId:c.id,subId:s.id}))));return a}
+function imageFor(obj){return obj.images&&obj.images.length?obj.images[0]:((DB.categories.find(c=>c.id===obj.catId)||{}).image||"")}
+function cardHTML(obj,kind="item"){
+ const img=obj.image||imageFor(obj);
+ const icon=obj.icon||"📍";
+ return `<article class="card ${img?"":"icon-card"}" tabindex="0" role="button" onclick="${kind==='category'?`openCategory('${obj.id}')`:kind==='sub'?`openSub('${obj.id}')`:`openDetail('${obj.id}')`}" onkeydown="if(event.key==='Enter')this.click()">
+ ${img?`<div class="card-media" style="background-image:url('${escapeAttr(img)}')"></div>`:`<span class="emoji">${icon}</span>`}
+ <div class="card-body"><h3>${escapeHTML(obj.title||obj.name)}</h3><p>${escapeHTML(obj.desc||"")}</p></div><span class="card-arrow">←</span></article>`;
+}
+function escapeHTML(s=""){return String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]))}
+function escapeAttr(s=""){return String(s).replace(/['"\\]/g,"")}
+function show(view){["homeView","listingView","detailView","searchView"].forEach(v=>$(v).classList.toggle("hidden",v!==view));window.scrollTo({top:0,behavior:"smooth"})}
+function goHome(){stack=[];currentCategory=null;currentSub=null; $("search").value="";show("homeView")}
+function goBack(){if(stack.length){const prev=stack.pop();if(prev.type==="home")show("homeView");else if(prev.type==="category")renderCategory(prev.id);else if(prev.type==="sub")renderSub(prev.cat,prev.id);else if(prev.type==="detail")renderDetail(prev.id,false)}else goHome()}
+function push(type,data={}){stack.push({type,...data})}
+function renderHome(){ $("mainCategories").innerHTML=DB.categories.map(c=>cardHTML(c,"category")).join("")}
+function openCategory(id){push("home");renderCategory(id)}
+function renderCategory(id){currentCategory=DB.categories.find(c=>c.id===id);currentSub=null;if(!currentCategory)return; $("crumb").textContent="الرئيسية / "+currentCategory.title;$("listingTitle").textContent=currentCategory.title;$("listingIntro").textContent=currentCategory.desc;$("listingCount").textContent=currentCategory.subs.length+" أقسام فرعية";$("listingGrid").innerHTML=currentCategory.subs.map(s=>cardHTML(s,"sub")).join("");$("listingSources").innerHTML=id==="history"?sourcesHTML():"";show("listingView")}
+function openSub(id){push("category",{id:currentCategory.id});renderSub(currentCategory.id,id)}
+function renderSub(catId,subId){currentCategory=DB.categories.find(c=>c.id===catId);currentSub=currentCategory?.subs.find(s=>s.id===subId);if(!currentSub)return;$("crumb").textContent="الرئيسية / "+currentCategory.title+" / "+currentSub.title;$("listingTitle").textContent=currentSub.title;$("listingIntro").textContent=currentSub.desc;$("listingCount").textContent=currentSub.items.length+" عناصر";$("listingGrid").innerHTML=currentSub.items.map(i=>cardHTML({...i,catId:catId})).join("");$("listingSources").innerHTML=catId==="history"?sourcesHTML():"";show("listingView")}
+function sourcesHTML(){return `<div class="sources"><h3>مصادر ومراجع للقراءة والتحقق</h3><ul>${DB.sources.map(x=>`<li>${escapeHTML(x)}</li>`).join("")}</ul><p style="font-size:12px;color:#697b7d;margin:10px 0 0">هذه قائمة مراجع استرشادية، وليست توثيقاً مستقلاً لكل معلومة في البطاقات. يجب ربط كل ادعاء بمصدره المحدد قبل النشر.</p></div>`}
+function openDetail(id){const item=allItems().find(i=>i.id===id);if(!item)return;push("sub",{cat:item.catId,id:item.subId});currentCategory=DB.categories.find(c=>c.id===item.catId);currentSub=currentCategory?.subs.find(s=>s.id===item.subId);renderDetail(id,true)}
+function renderDetail(id,doShow=true){const item=allItems().find(i=>i.id===id);if(!item)return;
+ const imgs=(item.images||[]).filter(Boolean);
+ const mainImg=imgs[0]||"";
+ const phone=item.phone||"",wa=item.whatsapp||phone;
+ const actions=[];
+ if(phone)actions.push(`<a class="action" href="tel:${escapeAttr(phone)}">☎ اتصال ${escapeHTML(phone)}</a>`);
+ if(wa)actions.push(`<a class="action" target="_blank" rel="noopener" href="https://wa.me/${escapeAttr(wa)}">◉ واتساب</a>`);
+ if(item.map)actions.push(`<a class="action" target="_blank" rel="noopener" href="${escapeAttr(item.map)}">⌖ الموقع على الخريطة</a>`);
+ $("detailCrumb").textContent=item.category+" / "+item.sub+" / "+item.name;
+ $("detailContent").innerHTML=`<div class="detail"><div><img id="mainDetailImage" class="detail-main-img" src="${escapeAttr(mainImg)}" alt="${escapeHTML(item.name)}" onerror="this.style.display='none'">
+ <div class="thumbs">${imgs.map((src,i)=>`<img src="${escapeAttr(src)}" class="${i===0?'active':''}" onclick="changePhoto(this,'${escapeAttr(src)}')" alt="صورة ${i+1}">`).join("")}</div>
+ ${!imgs.length?`<div class="info-box">لم تُضف صور حقيقية لهذا المكان بعد. أضف روابط الصور في خاصية <b>images</b> داخل قاعدة البيانات.</div>`:""}
+ </div><div><span class="eyebrow" style="color:#176b78">${escapeHTML(item.category)} · ${escapeHTML(item.sub)}</span><h2>${escapeHTML(item.name)}</h2><p class="detail-copy">${escapeHTML(item.desc||"لا توجد نبذة مضافة بعد.")}</p>
+ <div class="detail-actions">${actions.join("")||'<span class="action disabled">بيانات التواصل لم تُضف بعد</span>'}</div>
+ ${item.tips?`<div class="info-box"><strong>نصائح للزوار</strong>${escapeHTML(item.tips)}</div>`:""}
+ ${item.hours?`<div class="info-box"><strong>مواعيد العمل</strong>${escapeHTML(item.hours)}</div>`:""}
+ ${item.features?`<div class="info-box"><strong>المواصفات المطلوب استكمالها</strong>${item.features.map(x=>"• "+escapeHTML(x)).join("<br>")}</div>`:""}
+ ${!item.phone&&!item.whatsapp&&!item.map?`<div class="notice">بيانات الهاتف والواتساب والموقع غير متوفرة حالياً. لا تستخدم أرقاماً تجريبية أو عشوائية.</div>`:""}
+ </div></div>`;
+ if(doShow)show("detailView");
+}
+function changePhoto(el,src){$("mainDetailImage").src=src;document.querySelectorAll(".thumbs img").forEach(x=>x.classList.remove("active"));el.classList.add("active")}
+function searchAll(q){q=q.trim().toLowerCase();if(!q){show("homeView");return}const results=allItems().filter(i=>(i.name+" "+i.desc+" "+i.category+" "+i.sub).toLowerCase().includes(q));$("searchIntro").textContent=`تم العثور على ${results.length} نتيجة لعبارة «${q}».`;$("searchGrid").innerHTML=results.length?results.map(i=>cardHTML(i)).join(""):'<div class="empty">لا توجد نتائج مطابقة. جرّب كلمة أخرى.</div>';show("searchView")}
+$("search").addEventListener("input",e=>{const q=e.target.value;if(q.trim().length>=2)searchAll(q);else if(!q.trim())show("homeView")});
+renderHome();
+</script>
+</body>
+</html>
